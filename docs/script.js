@@ -4,7 +4,7 @@
 // reconstructed for analysis (the true method key is stored in each submission).
 // NOTE: ALEX ('with_shap_drlearner') is hidden in this round -- its explanations
 // were already rated in the previous round. Re-add it here to restore it.
-const EXPLANATION_METHODS = ['cot', 'hypogenic', 'researchagent'];
+const EXPLANATION_METHODS = ['cot', 'hypogenic', 'researchagent', 'ai_coscientist'];
 
 // Cohorts where only a subset of methods is available on the site.
 const cohortMethodOverrides = {};
@@ -525,7 +525,7 @@ function normalizeHypotheses(data, method, rand = Math.random) {
             importance_rank: i + 1
         }));
     }
-    // ALEX, CoT, ResearchAgent all use feature_hypotheses array
+    // ALEX, CoT, ResearchAgent, AI Co-Scientist all use feature_hypotheses array
     let hypotheses = (data.feature_hypotheses || []).map((h, i) => ({
         feature_name: h.feature_name,
         mechanisms: (h.mechanisms || []).map(m => ({ description: m.description })),
