@@ -237,22 +237,22 @@ const ratingGates = [
     {
         id: 'is_biologically_coherent',
         label: 'Q1: Logical Coherence',
-        description: 'Does the explanation make sense and follow a clear line of reasoning? Look for a plausible biological, pharmacological, physiological, or clinical mechanism connecting the feature to different treatment effects. DISAGREE if the explanation is only a statistical/epidemiological claim, uses circular reasoning, or is logically inconsistent.'
+        description: 'Does the explanation present a clear and logically consistent line of reasoning? Focus on the internal logic of the explanation, rather than its scientific plausibility. DISAGREE if the reasoning is unclear, contradictory, circular, or contains logical gaps.'
     },
     {
         id: 'is_causally_plausible',
-        label: 'Q2: Causal Plausibility',
-        description: 'Is the proposed relationship between the patient characteristic and the treatment effect clinically or biologically plausible? AGREE example: "Patients with renal impairment clear the drug more slowly, leading to higher effective exposure and greater benefit." DISAGREE if the explanation collapses to absolute-risk amplification with constant relative risk reduction (e.g., "older patients benefit more" only because they have higher baseline event rates), or relies on post-treatment variables, reverse causality, or trivial severity proxies.'
+        label: 'Q2: Plausibility',
+        description: 'Is it clinically or biologically plausible that the patient characteristic modifies the treatment effect? Assess whether the explanation provides a scientifically credible rationale for such modification. DISAGREE if the proposed mechanism is implausible, lacks a credible scientific basis, or contradicts established clinical or biological knowledge.'
     },
     {
         id: 'is_clinically_actionable',
         label: 'Q3: Clinical Actionability',
-        description: 'Could the explanation help inform clinical interpretation or decision-making? Does it identify a patient subgroup with a distinct treatment recommendation that could be applied in practice?'
+        description: 'If supported by evidence, could the proposed hypothesis influence your treatment decisions for patients with this characteristic?'
     },
     {
         id: 'is_literature_backed',
-        label: 'Q4: Evidence Quality',
-        description: 'Is the explanation well supported by the information provided and/or relevant clinical evidence? AGREE if you are aware of supporting evidence (RCT subgroup analyses, meta-analyses, clinical guidelines, or well-known clinical observations); DISAGREE if you have never encountered this explanation in the literature or clinical practice.'
+        label: 'Q4: Evidence Support',
+        description: 'Are you aware of clinical literature that supports the proposed hypothesis? AGREE if you are aware of relevant clinical evidence supporting the hypothesis. DISAGREE if you are unaware of such evidence or if the evidence you are aware of is inconclusive or contradictory.'
     }
 ];
 
